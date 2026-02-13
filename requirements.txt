@@ -1,0 +1,16 @@
+# Data Generation
+faker==22.0.0
+
+# Kafka / Streaming
+kafka-python==2.0.2
+
+# Spark
+pyspark==3.5.0
+
+# Databases
+pymongo==4.6.1
+mysql-connector-python==8.2.0
+redis==5.0.1
+
+# Future components (add as needed)
+# apache-airflow==2.8.0
